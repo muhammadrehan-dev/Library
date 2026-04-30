@@ -1,0 +1,48 @@
+1,White Nights,Fyodor Dostoevsky,Fiction,true
+2,1984,George Orwell,Dystopia,true
+3,To Kill a Mockingbird,Harper Lee,Fiction,true
+4,The Great Gatsby,F. Scott Fitzgerald,Fiction,true
+5,Brave New World,Aldous Huxley,Dystopia,true
+6,The Alchemist,Paulo Coelho,Philosophy,true
+7,Crime and Punishment,Fyodor Dostoevsky,Fiction,true
+8,Animal Farm,George Orwell,Satire,true
+9,The Catcher in the Rye,J.D. Salinger,Fiction,true
+10,Atomic Habits,James Clear,Self-Help,true
+11,Clean Code,Robert C. Martin,Technology,false
+12,The Idiot,Fyodor Dostoevsky,Fiction,true
+13,Sapiens,Yuval Noah Harari,History,true
+14,The Hobbit,J.R.R. Tolkien,Fantasy,false
+15,Harry Potter and the Sorcerer Stone,J.K. Rowling,Fantasy,true
+16,Imran Series - Mr. X,Ibne Safi,Urdu Fiction,true
+17,Imran Series - Professor Dooms,Ibne Safi,Urdu Fiction,true
+18,Imran Series - Zehreeli Aurat,Ibne Safi,Urdu Fiction,false
+19,Imran Series - Black Zero,Ibne Safi,Urdu Fiction,true
+20,Imran Series - Chacha Cyclone,Ibne Safi,Urdu Fiction,true
+21,Toba Tek Singh,Saadat Hasan Manto,Urdu Afsana,true
+22,Manto Ke Behtareen Afsane,Saadat Hasan Manto,Urdu Afsana,true
+23,Sarmad,Kavish Siddiqui,Urdu Fiction,true
+24,Khoj,Kashif Zulfiqar,Urdu Fiction,true
+25,Junoon,Kashif Zulfiqar,Urdu Fiction,false
+26,Kiran Kahani,Kashif Zulfiqar,Urdu Fiction,true
+27,Andhere Ka Safar,Kashif Zulfiqar,Urdu Fiction,true
+28,Shayad,John Elia,Urdu Poetry,true
+29,Yani,John Elia,Urdu Poetry,true
+30,Gumaan,John Elia,Urdu Poetry,false
+31,Lekin,John Elia,Urdu Poetry,true
+32,Goya,John Elia,Urdu Poetry,true
+33,Farda,John Elia,Urdu Poetry,false
+34,Na Hone Ka Izhar,John Elia,Urdu Poetry,true
+35,Jannat Kay Patay,Nimra Ahmed,Urdu Novel,true
+36,Aab e Hayat,Umera Ahmed,Urdu Novel,true
+37,Peer e Kamil,Umera Ahmed,Urdu Novel,true
+38,Man O Salwa,Umera Ahmed,Urdu Novel,false
+39,Namal,Nimra Ahmed,Urdu Novel,true
+40,Mushaf,Nimra Ahmed,Urdu Novel,true
+41,Haalim,Nimra Ahmed,Urdu Novel,false
+42,La Hasil,Umera Ahmed,Urdu Novel,true
+43,Allah Mian Ka Ghar,Umera Ahmed,Urdu Novel,true
+44,Mohabbat Subh Ka Sitara Hai,Bano Qudsia,Urdu Novel,true
+45,Raja Gidh,Bano Qudsia,Urdu Novel,true
+46,Dasht e Soos,Intizar Husain,Urdu Novel,false
+47,Basti,Intizar Husain,Urdu Novel,true
+48,Bachpan Ka December,Hashim Nadeem,Urdu Novel,true
